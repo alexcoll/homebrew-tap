@@ -1,8 +1,8 @@
 class BandcampDlRb < Formula
   desc "Download your Bandcamp purchases and organize them for a Plex library"
   homepage "https://github.com/alexcoll/bandcamp-dl-rb"
-  url "https://github.com/alexcoll/bandcamp-dl-rb/archive/refs/tags/v1.6.0.tar.gz"
-  sha256 "ecc79ff89440b5913707b47e24c5387d58d2e917d83f41459727363536303b04"
+  url "https://github.com/alexcoll/bandcamp-dl-rb/archive/refs/tags/v1.6.1.tar.gz"
+  sha256 "70e739b9ecd0c11d35e6ef3ceda2b0db26f14ec11d037d3e0082dd259f573f81"
   license "GPL-3.0-only"
 
   depends_on "ruby"
